@@ -9,7 +9,7 @@ title-block-banner: ./thumbnail.webp
 This blog is the place where I will share my articulations with the people of the world.
 
 ::::: {#fig-namaste}
-![](./namaste.webp)
+![](./namaste.webp){width=40%}
 
 Namaskar
 :::::

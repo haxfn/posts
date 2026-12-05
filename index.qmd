@@ -16,5 +16,5 @@ sidebar: posts
 ::: {.column-margin}
 ![](profile.webp){height=400px}
 
-This image carefuly depicts the objective reality of this blog.
+This image carefully depicts the objective reality of this blog.
 :::
